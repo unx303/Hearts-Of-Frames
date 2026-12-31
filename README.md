@@ -50,7 +50,7 @@ On an uncapped speed the engine draws one frame per simulated hour, so plainer g
 
 - Speed 5 suits peacetime and the early war.
 - Drop to speed 4, then 3, as each hour takes longer to simulate. Use speed 3 in Millennium Dawn.
-- `-render_thread` in Steam's launch options is an undocumented option that is said to draw alongside the simulation. Remove it if you see glitches or crashes.
+- Do not use the undocumented `-render_thread` launch option. The game crashed twice in one evening with it on, both times in the same background-thread code (1.20.2).
 
 ## Measure
 
